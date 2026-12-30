@@ -2,6 +2,11 @@
 
 All notable changes to these draft pre-registration materials are listed here. The study has not yet been registered. All simulated data in this repository are pipeline test data and are not study findings.
 
+## Unreleased
+
+- The automated output check now compares CSV outputs within floating-point tolerance (relative 1e-9) and checks figures for presence, because last-digit rounding and PNG bytes can differ across machines.
+- The AI assistance disclosures now state that citation checks and reproducibility reruns were done by AI tools under Aby Abraham's direction and by the automated workflow.
+
 ## v0.2.2-draft (December 29, 2026)
 
 - Added a scale permissions table to the README, listing each validated instrument, its source, the terms verified on the publisher or author page (or "To be confirmed with authors"), the permission status, and whether items are reproduced or placeholders.

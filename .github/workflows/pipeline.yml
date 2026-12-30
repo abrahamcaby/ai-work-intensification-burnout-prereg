@@ -28,4 +28,4 @@ jobs:
       - name: Check preview validation passed
         run: python -c "import json, sys; sys.exit(0 if json.load(open('analysis/output_preview/preview_validation_report.json'))['preview_validation_passed'] else 1)"
       - name: Check simulated data and outputs match the committed files
-        run: git diff --exit-code -- analysis/data analysis/output
+        run: python .github/scripts/compare_outputs.py
