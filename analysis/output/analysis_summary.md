@@ -1,7 +1,7 @@
 # Analysis Pipeline Summary (v23 - Lean Validated Core | Mode: synthetic)
 
 **WARNING: SIMULATED DATA (PRE-REGISTRATION PIPELINE TEST).**
-All numbers below were generated from 100% synthetic data to verify the pre-registered cleaning, psychometric, and OLS-HC3 regression pipeline prior to IRB approval and data collection. No human participant data are included.
+All numbers below were generated from 100% synthetic data to verify the planned cleaning, psychometric, and OLS-HC3 regression pipeline prior to IRB approval and data collection. No human participant data are included.
 
 Primary predictor: **AI Intensification and Boundary-Erosion Composite (AIBC)**.
 

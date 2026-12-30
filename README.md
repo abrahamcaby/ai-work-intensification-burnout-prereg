@@ -87,7 +87,7 @@ Institutional Review Board (IRB) exempt or expedited review will be obtained bef
 ## How to Cite
 
 ```text
-Abraham, A. (2026). Productivity Gains, Work Intensification, Boundary Erosion, and Burnout Among Knowledge Workers Who View AI Favorably: Draft Pre-Registration Materials (Not Yet Registered) (Version 0.2.0-draft) [Pre-registration materials]. https://doi.org/10.5281/zenodo.25733976
+Abraham, A. (2026). Productivity Gains, Work Intensification, Boundary Erosion, and Burnout Among Knowledge Workers Who View AI Favorably: Draft Pre-Registration Materials (Not Yet Registered) (Version 0.2.1-draft) [Pre-registration materials]. https://doi.org/10.5281/zenodo.25733976
 ```
 
 Machine-readable citation metadata are available in [CITATION.cff](CITATION.cff).

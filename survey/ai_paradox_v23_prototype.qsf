@@ -2603,17 +2603,17 @@
       "SurveyID": "SV_PLACEHOLDER0000",
       "Element": "SQ",
       "PrimaryAttribute": "QID22",
-      "SecondaryAttribute": "DEBRIEF, SUPPORT RESOURCES & PROLIFIC COMPLETION CODE: Thank you for participati",
+      "SecondaryAttribute": "DEBRIEF, SUPPORT RESOURCES & COMPLETION CODE: Thank you for participating. This ",
       "TertiaryAttribute": null,
       "Payload": {
-        "QuestionText": "DEBRIEF, SUPPORT RESOURCES & PROLIFIC COMPLETION CODE: Thank you for participating. This survey is a research questionnaire. It is not a clinical assessment and it does not provide a diagnosis. Because this survey asked about work stress and mood, support is available if you would like it. If you are in crisis or thinking about suicide, call or text 988 in the United States to reach the 988 Suicide & Crisis Lifeline (free, confidential, 24/7). You can also text HOME to 741741 to reach the Crisis Text Line (free, confidential, 24/7). For mental health or substance use treatment referrals, call the SAMHSA National Helpline at 1-800-662-4357 (free, confidential, 24/7). Questions about this study: Principal Investigator Aby Abraham, [PI CONTACT EMAIL - INSERT BEFORE LAUNCH]. Questions about your rights as a research participant: [IRB NAME AND CONTACT - INSERT AFTER IRB DETERMINATION]. IMPORTANT: Click Next below to submit your responses. Your Prolific completion code will appear on the final confirmation screen after submission.",
+        "QuestionText": "DEBRIEF, SUPPORT RESOURCES & COMPLETION CODE: Thank you for participating. This survey is a research questionnaire. It is not a clinical assessment and it does not provide a diagnosis. Because this survey asked about work stress and mood, support is available if you would like it. If you are in crisis or thinking about suicide, call or text 988 in the United States to reach the 988 Suicide & Crisis Lifeline (free, confidential, 24/7). You can also text HOME to 741741 to reach the Crisis Text Line (free, confidential, 24/7). For mental health or substance use treatment referrals, call the SAMHSA National Helpline at 1-800-662-4357 (free, confidential, 24/7). Questions about this study: Principal Investigator Aby Abraham, [PI CONTACT EMAIL - INSERT BEFORE LAUNCH]. Questions about your rights as a research participant: [IRB NAME AND CONTACT - INSERT AFTER IRB DETERMINATION]. IMPORTANT: Click Next below to submit your responses. Your completion code for the recruitment platform will appear on the final confirmation screen after submission.",
         "DataExportTag": "DEBRIEF",
         "QuestionType": "DB",
         "Selector": "TB",
         "Configuration": {
           "QuestionDescriptionOption": "UseText"
         },
-        "QuestionDescription": "DEBRIEF, SUPPORT RESOURCES & PROLIFIC COMPLETION CODE: Thank you for participati",
+        "QuestionDescription": "DEBRIEF, SUPPORT RESOURCES & COMPLETION CODE: Thank you for participating. This ",
         "QuestionID": "QID22",
         "Language": [],
         "NextChoiceId": 1,

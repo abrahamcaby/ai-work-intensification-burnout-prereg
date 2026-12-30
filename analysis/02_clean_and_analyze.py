@@ -2,7 +2,7 @@
 """
 02_clean_and_analyze.py
 
-End-to-end reproducible cleaning, psychometric reliability, pre-registered OLS
+End-to-end reproducible cleaning, psychometric reliability, planned OLS
 regression (HC3 robust standard errors), bootstrap H2/H1 ratio, signed
 semipartial-r P1-inc unique-R2 CI, Tier 2 Holm-Bonferroni correction,
 multiple-imputation sensitivity, and figure generation for Study Protocol v23
@@ -517,7 +517,7 @@ def main() -> None:
     assert phq_max <= 3, f"PHQ-8 values exceed 3 (max = {phq_max}); check QID15 RecodeValues (1-4 -> 0-3)."
     assert phq_min >= 0, f"PHQ-8 values below 0 (min = {phq_min})."
 
-    # 1. Pre-registered sequential exclusions
+    # 1. Planned sequential exclusions
     flow = []
     n_start = len(df)
     flow.append({"step": 0, "rule": "Raw Qualtrics rows (including preview/test rows)", "excluded": 0, "remaining": n_start})
@@ -732,7 +732,7 @@ def main() -> None:
     within_cap = float(np.mean([ben_corr.loc[a, b] for i, a in enumerate(ben_cap_cols) for b in ben_cap_cols[i + 1:]]))
     cross_ben = float(np.mean([ben_corr.loc[a, b] for a in ben_time_cols for b in ben_cap_cols]))
 
-    # 3. Pre-registered OLS regressions with HC3 robust standard errors
+    # 3. Planned OLS regressions with HC3 robust standard errors
     base_covs = (
         "QWI_Workload_z + NEUR_MiniIPIP_z + JCTRL_Autonomy_z + JINSEC_Insecurity_z "
         "+ HOURS_WK_z + SUPERVISOR + C(OCC_GROUP) + AI_INTENSITY_z "
@@ -1051,7 +1051,7 @@ def main() -> None:
 
     banner = (
         "**WARNING: SIMULATED DATA (PRE-REGISTRATION PIPELINE TEST).**\n"
-        "All numbers below were generated from 100% synthetic data to verify the pre-registered cleaning, psychometric, and OLS-HC3 regression pipeline prior to IRB approval and data collection. No human participant data are included."
+        "All numbers below were generated from 100% synthetic data to verify the planned cleaning, psychometric, and OLS-HC3 regression pipeline prior to IRB approval and data collection. No human participant data are included."
         if mode == "synthetic"
         else "**MAIN STUDY ANALYSIS OUTPUT (REAL PARTICIPANT DATA).**"
     )

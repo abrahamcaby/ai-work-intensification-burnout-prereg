@@ -6,7 +6,7 @@ abstract: "Draft protocol, draft preregistration, survey prototype, and analysis
 authors:
   - family-names: "Abraham"
     given-names: "Aby"
-version: "0.2.0-draft"
+version: "0.2.1-draft"
 date-released: "2026-12-29"
 doi: "10.5281/zenodo.25733976"
 license:

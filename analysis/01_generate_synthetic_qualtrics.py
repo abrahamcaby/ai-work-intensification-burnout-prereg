@@ -6,7 +6,7 @@ SIMULATED DATA (PRE-REGISTRATION PIPELINE TEST)
 Generates:
 1. data/synthetic_qualtrics_export.csv: realistic 3-row-header Qualtrics numeric
    CSV export (328 simulated rows, including 3 injected Preview/Test rows,
-   yielding ~269 valid analytic rows after pre-registered exclusions).
+   yielding ~269 valid analytic rows after planned exclusions).
 2. data/preview_known_answer_test.csv: 4 known-answer preview rows, Qualtrics Preview
    export (Status = 1) covering PHQ-8 totals 0 and 24, all 4 PHQ levels (0-3),
    both binary values (0/1), numeric occupation/gender codes, both BlockOrders,

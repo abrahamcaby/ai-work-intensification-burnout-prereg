@@ -8,7 +8,7 @@
   ],
   "description": "<p>Draft protocol, draft preregistration, survey prototype, and analysis code for a planned cross-sectional study of AI-related work intensification, boundary erosion, and burnout among employed US knowledge workers who view AI favorably. Draft pre-registration materials; the study has not yet been registered. Registration on OSF is planned after the timing pilot. IRB review pending; no participant data collected.</p><p>All data in this repository are 100% simulated pre-registration pipeline test data and are not study findings.</p><p>Aby Abraham designed and directed this study with assistance from AI tools under his direction. Grok Bot assisted with preparing the materials and an adversarial design review, and OpenAI Codex and Anthropic Claude Code independently cross-checked the survey file and analysis code. AI assistance disclosures are included in the README, the study protocol (section 9), and the draft preregistration (section 25).</p><p>Code is licensed under the MIT License. Text, documentation, original survey materials, and simulated data are licensed under CC BY 4.0. Third-party validated scales remain under their owners' terms and are cited only.</p>",
   "license": "cc-by-4.0",
-  "version": "0.2.0-draft",
+  "version": "0.2.1-draft",
   "keywords": [
     "occupational health psychology",
     "burnout",
