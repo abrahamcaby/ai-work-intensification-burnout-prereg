@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local credentials and environment files
+.env
+.env.*
+
+# Additional analysis runs; do not commit participant or preview exports
+analysis/output_preview/
+analysis/output_main/
+preview_exports/

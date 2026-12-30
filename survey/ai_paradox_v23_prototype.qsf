@@ -1,0 +1,2624 @@
+{
+  "SurveyEntry": {
+    "SurveyID": "SV_PLACEHOLDER0000",
+    "SurveyName": "AI Work Paradox Study (v23 Lean Validated Core - 29 Qs Free-Plan Compatible)",
+    "SurveyDescription": "Lean Validated Core (Option A, ~15 min), consolidated to 29 question objects with on-screen Prolific completion codes (no redirects) to fit Qualtrics Free Account question/redirect limits without dropping any measures or altering Aby Abraham's approved wording. NOTE: Qualtrics Free Accounts cap total recorded responses at 500 per user; see QUALTRICS_IMPORT_GUIDE.md.",
+    "SurveyOwnerID": "UR_PLACEHOLDER0000",
+    "SurveyBrandID": "BRAND_PLACEHOLDER",
+    "SurveyLanguage": "EN",
+    "SurveyActiveResponseSet": "RS_vjs0OaQmk8JnACk",
+    "DivisionID": null,
+    "SurveyStatus": "Inactive",
+    "SurveyStartDate": "0000-00-00 00:00:00",
+    "SurveyExpirationDate": "0000-00-00 00:00:00",
+    "SurveyCreationDate": "2026-12-26 12:00:00",
+    "CreatorID": "UR_PLACEHOLDER0000",
+    "LastModified": "2026-12-28 16:58:00",
+    "LastAccessed": "0000-00-00 00:00:00",
+    "LastActivated": "0000-00-00 00:00:00",
+    "Deleted": null
+  },
+  "SurveyElements": [
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "BL",
+      "PrimaryAttribute": "Survey Blocks",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": [
+        {
+          "Type": "Default",
+          "Description": "Block 1a: Informed Consent (Standalone First Screen)",
+          "ID": "BL_YNOCRHdikdttBlL",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID1"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        {
+          "Type": "Standard",
+          "Description": "Block 1b: AI Definition & Eligibility Screener",
+          "ID": "BL_88jFs2y6OW50uaW",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID23"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID2"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID4"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID5"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        {
+          "Type": "Standard",
+          "Description": "Block 2: AI Gains & Past-Month AI Behaviors",
+          "ID": "BL_GTeYuAQXxxG0jSX",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID7"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID8"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID9"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID10"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        {
+          "Type": "Standard",
+          "Description": "Block 3: Validated Mechanisms (IDS, REQ, Boundary Control) + ATTN_1",
+          "ID": "BL_3nQvZ8kLpR2xTmW",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID11"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID17"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID12"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID13"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        {
+          "Type": "Standard",
+          "Description": "Block 4: Outcomes (BAT-12 & PHQ-8)",
+          "ID": "BL_9hJdK4sVcB7yUeN",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID14"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID15"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        {
+          "Type": "Standard",
+          "Description": "Block 5: Controls & ATTN_2",
+          "ID": "BL_5tRwE1aZqX6cMfP",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID16"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID18"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID25"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID19"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID20"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        {
+          "Type": "Standard",
+          "Description": "Block 6: Work/AI Context, Demographics & Debrief",
+          "ID": "BL_2mLpO8nBvC4xZaQ",
+          "BlockElements": [
+            {
+              "Type": "Question",
+              "QuestionID": "QID21"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID26"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID27"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID28"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID32"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID33"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID34"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID35"
+            },
+            {
+              "Type": "Question",
+              "QuestionID": "QID22"
+            }
+          ],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        },
+        {
+          "Type": "Trash",
+          "Description": "Trash / Unused Questions",
+          "ID": "BL_7kJhG3fDsA9wErT",
+          "BlockElements": [],
+          "Options": {
+            "BlockLocking": "false",
+            "RandomizeQuestions": "false",
+            "BlockVisibility": "Collapsed"
+          }
+        }
+      ]
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "FL",
+      "PrimaryAttribute": "Survey Flow",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "FlowID": "FL_1",
+        "Type": "Root",
+        "Flow": [
+          {
+            "Type": "EmbeddedData",
+            "FlowID": "FL_2",
+            "EmbeddedData": [
+              {
+                "Description": "PROLIFIC_PID",
+                "Type": "Recipient",
+                "Field": "PROLIFIC_PID",
+                "VariableType": "String",
+                "DataVisibility": [],
+                "AnalyzeText": false
+              },
+              {
+                "Description": "STUDY_ID",
+                "Type": "Recipient",
+                "Field": "STUDY_ID",
+                "VariableType": "String",
+                "DataVisibility": [],
+                "AnalyzeText": false
+              },
+              {
+                "Description": "SESSION_ID",
+                "Type": "Recipient",
+                "Field": "SESSION_ID",
+                "VariableType": "String",
+                "DataVisibility": [],
+                "AnalyzeText": false
+              },
+              {
+                "Description": "BlockOrder",
+                "Type": "Custom",
+                "Field": "BlockOrder",
+                "VariableType": "String",
+                "Value": "",
+                "DataVisibility": [],
+                "AnalyzeText": false
+              }
+            ]
+          },
+          {
+            "Type": "Standard",
+            "ID": "BL_YNOCRHdikdttBlL",
+            "FlowID": "FL_3",
+            "Autofill": []
+          },
+          {
+            "Type": "Branch",
+            "FlowID": "FL_12",
+            "Description": "Require Affirmative Informed Consent (Screen Out if Yes is Not Selected)",
+            "BranchLogic": {
+              "0": {
+                "0": {
+                  "LogicType": "Question",
+                  "QuestionID": "QID1",
+                  "ChoiceLocator": "q://QID1/SelectableChoice/1",
+                  "Operator": "NotSelected",
+                  "Type": "Expression",
+                  "QuestionIsInLoop": "no",
+                  "QuestionIDFromLocator": "QID1",
+                  "LeftOperand": "q://QID1/SelectableChoice/1"
+                },
+                "Type": "If"
+              },
+              "Type": "BooleanExpression"
+            },
+            "Flow": [
+              {
+                "Type": "EndSurvey",
+                "FlowID": "FL_13",
+                "EndingType": "Default"
+              }
+            ]
+          },
+          {
+            "Type": "Standard",
+            "ID": "BL_88jFs2y6OW50uaW",
+            "FlowID": "FL_14",
+            "Autofill": []
+          },
+          {
+            "Type": "Branch",
+            "FlowID": "FL_4",
+            "Description": "Enforce Affirmative Eligibility on All Screeners (Blank or Ineligible -> End Survey)",
+            "BranchLogic": {
+              "0": {
+                "0": {
+                  "LogicType": "Question",
+                  "QuestionID": "QID2",
+                  "ChoiceLocator": "q://QID2/SelectableChoice/1/1",
+                  "Operator": "NotSelected",
+                  "Type": "Expression",
+                  "QuestionIsInLoop": "no",
+                  "QuestionIDFromLocator": "QID2",
+                  "LeftOperand": "q://QID2/SelectableChoice/1/1"
+                },
+                "1": {
+                  "LogicType": "Question",
+                  "QuestionID": "QID2",
+                  "ChoiceLocator": "q://QID2/SelectableChoice/2/1",
+                  "Operator": "NotSelected",
+                  "Type": "Expression",
+                  "Conjuction": "Or",
+                  "QuestionIsInLoop": "no",
+                  "QuestionIDFromLocator": "QID2",
+                  "LeftOperand": "q://QID2/SelectableChoice/2/1"
+                },
+                "2": {
+                  "LogicType": "Question",
+                  "QuestionID": "QID2",
+                  "ChoiceLocator": "q://QID2/SelectableChoice/3/1",
+                  "Operator": "NotSelected",
+                  "Type": "Expression",
+                  "Conjuction": "Or",
+                  "QuestionIsInLoop": "no",
+                  "QuestionIDFromLocator": "QID2",
+                  "LeftOperand": "q://QID2/SelectableChoice/3/1"
+                },
+                "Type": "If"
+              },
+              "1": {
+                "0": {
+                  "LogicType": "Question",
+                  "QuestionID": "QID4",
+                  "ChoiceLocator": "q://QID4/SelectableChoice/3",
+                  "Operator": "NotSelected",
+                  "Type": "Expression",
+                  "QuestionIsInLoop": "no",
+                  "QuestionIDFromLocator": "QID4",
+                  "LeftOperand": "q://QID4/SelectableChoice/3"
+                },
+                "1": {
+                  "LogicType": "Question",
+                  "QuestionID": "QID4",
+                  "ChoiceLocator": "q://QID4/SelectableChoice/4",
+                  "Operator": "NotSelected",
+                  "Type": "Expression",
+                  "Conjuction": "And",
+                  "QuestionIsInLoop": "no",
+                  "QuestionIDFromLocator": "QID4",
+                  "LeftOperand": "q://QID4/SelectableChoice/4"
+                },
+                "2": {
+                  "LogicType": "Question",
+                  "QuestionID": "QID4",
+                  "ChoiceLocator": "q://QID4/SelectableChoice/5",
+                  "Operator": "NotSelected",
+                  "Type": "Expression",
+                  "Conjuction": "And",
+                  "QuestionIsInLoop": "no",
+                  "QuestionIDFromLocator": "QID4",
+                  "LeftOperand": "q://QID4/SelectableChoice/5"
+                },
+                "Type": "ElseIf"
+              },
+              "2": {
+                "0": {
+                  "LogicType": "Question",
+                  "QuestionID": "QID5",
+                  "ChoiceLocator": "q://QID5/SelectableChoice/1/4",
+                  "Operator": "NotSelected",
+                  "Type": "Expression",
+                  "QuestionIsInLoop": "no",
+                  "QuestionIDFromLocator": "QID5",
+                  "LeftOperand": "q://QID5/SelectableChoice/1/4"
+                },
+                "1": {
+                  "LogicType": "Question",
+                  "QuestionID": "QID5",
+                  "ChoiceLocator": "q://QID5/SelectableChoice/1/5",
+                  "Operator": "NotSelected",
+                  "Type": "Expression",
+                  "Conjuction": "And",
+                  "QuestionIsInLoop": "no",
+                  "QuestionIDFromLocator": "QID5",
+                  "LeftOperand": "q://QID5/SelectableChoice/1/5"
+                },
+                "Type": "ElseIf"
+              },
+              "3": {
+                "0": {
+                  "LogicType": "Question",
+                  "QuestionID": "QID5",
+                  "ChoiceLocator": "q://QID5/SelectableChoice/2/4",
+                  "Operator": "NotSelected",
+                  "Type": "Expression",
+                  "QuestionIsInLoop": "no",
+                  "QuestionIDFromLocator": "QID5",
+                  "LeftOperand": "q://QID5/SelectableChoice/2/4"
+                },
+                "1": {
+                  "LogicType": "Question",
+                  "QuestionID": "QID5",
+                  "ChoiceLocator": "q://QID5/SelectableChoice/2/5",
+                  "Operator": "NotSelected",
+                  "Type": "Expression",
+                  "Conjuction": "And",
+                  "QuestionIsInLoop": "no",
+                  "QuestionIDFromLocator": "QID5",
+                  "LeftOperand": "q://QID5/SelectableChoice/2/5"
+                },
+                "Type": "ElseIf"
+              },
+              "Type": "BooleanExpression"
+            },
+            "Flow": [
+              {
+                "Type": "EndSurvey",
+                "FlowID": "FL_5",
+                "EndingType": "Default"
+              }
+            ]
+          },
+          {
+            "Type": "BlockRandomizer",
+            "FlowID": "FL_6",
+            "SubSet": 1,
+            "EvenPresentation": true,
+            "Flow": [
+              {
+                "Type": "Group",
+                "FlowID": "FL_7",
+                "Description": "Order A: AI Gains & Behaviors First",
+                "Flow": [
+                  {
+                    "Type": "EmbeddedData",
+                    "FlowID": "FL_15",
+                    "EmbeddedData": [
+                      {
+                        "Description": "BlockOrder",
+                        "Type": "Custom",
+                        "Field": "BlockOrder",
+                        "VariableType": "String",
+                        "Value": "OrderA_AI_First",
+                        "DataVisibility": [],
+                        "AnalyzeText": false
+                      }
+                    ]
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_GTeYuAQXxxG0jSX",
+                    "FlowID": "FL_16",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_3nQvZ8kLpR2xTmW",
+                    "FlowID": "FL_17",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_9hJdK4sVcB7yUeN",
+                    "FlowID": "FL_18",
+                    "Autofill": []
+                  }
+                ]
+              },
+              {
+                "Type": "Group",
+                "FlowID": "FL_8",
+                "Description": "Order B: Outcomes First",
+                "Flow": [
+                  {
+                    "Type": "EmbeddedData",
+                    "FlowID": "FL_19",
+                    "EmbeddedData": [
+                      {
+                        "Description": "BlockOrder",
+                        "Type": "Custom",
+                        "Field": "BlockOrder",
+                        "VariableType": "String",
+                        "Value": "OrderB_Outcomes_First",
+                        "DataVisibility": [],
+                        "AnalyzeText": false
+                      }
+                    ]
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_9hJdK4sVcB7yUeN",
+                    "FlowID": "FL_20",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_3nQvZ8kLpR2xTmW",
+                    "FlowID": "FL_21",
+                    "Autofill": []
+                  },
+                  {
+                    "Type": "Standard",
+                    "ID": "BL_GTeYuAQXxxG0jSX",
+                    "FlowID": "FL_22",
+                    "Autofill": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "Type": "Standard",
+            "ID": "BL_5tRwE1aZqX6cMfP",
+            "FlowID": "FL_9",
+            "Autofill": []
+          },
+          {
+            "Type": "Standard",
+            "ID": "BL_2mLpO8nBvC4xZaQ",
+            "FlowID": "FL_10",
+            "Autofill": []
+          },
+          {
+            "Type": "EndSurvey",
+            "FlowID": "FL_11",
+            "EndingType": "Default"
+          }
+        ],
+        "Properties": {
+          "Count": 22,
+          "RemovedFieldsets": []
+        }
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SO",
+      "PrimaryAttribute": "Survey Options",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "BackButton": "false",
+        "SaveAndContinue": "true",
+        "SurveyProtection": "PublicSurvey",
+        "AnonymizeResponse": "Yes",
+        "Header": "",
+        "Footer": "",
+        "ProgressBarDisplay": "Text",
+        "PartialData": "+1 week",
+        "SurveyExpiration": "None",
+        "ValidationMessage": null,
+        "SurveyTitle": "AI Work Paradox Study (v23 Prototype)",
+        "SurveyTermination": "DefaultMessage"
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "RS",
+      "PrimaryAttribute": "RS_vjs0OaQmk8JnACk",
+      "SecondaryAttribute": "Default Response Set",
+      "TertiaryAttribute": null,
+      "Payload": null
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SCO",
+      "PrimaryAttribute": "Scoring",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "ScoringCategories": [],
+        "ScoringCategoryGroups": [],
+        "ScoringSummaryCategory": null,
+        "ScoringSummaryAfterQuestions": 0,
+        "ScoringSummaryAfterSurvey": 0,
+        "DefaultScoringCategory": null,
+        "AutoScoringCategory": null
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "PROJ",
+      "PrimaryAttribute": "CORE",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": "1.1.0",
+      "Payload": {
+        "ProjectCategory": "CORE",
+        "SchemaVersion": "1.1.0"
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "STAT",
+      "PrimaryAttribute": "Survey Statistics",
+      "SecondaryAttribute": null,
+      "TertiaryAttribute": null,
+      "Payload": {
+        "MobileCompatible": true,
+        "ID": "Survey Statistics"
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "QC",
+      "PrimaryAttribute": "Survey Question Count",
+      "SecondaryAttribute": "29",
+      "TertiaryAttribute": null,
+      "Payload": null
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID1",
+      "SecondaryAttribute": "INFORMED CONSENT (DRAFT - INSERT IRB-APPROVED CONSENT TEXT BEFORE LAUNCH): Do yo",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "INFORMED CONSENT (DRAFT - INSERT IRB-APPROVED CONSENT TEXT BEFORE LAUNCH): Do you agree to participate in this ~15-minute research survey?",
+        "DataExportTag": "CONSENT",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "INFORMED CONSENT (DRAFT - INSERT IRB-APPROVED CONSENT TEXT BEFORE LAUNCH): Do yo",
+        "Choices": {
+          "1": {
+            "Display": "Yes, I consent to participate"
+          },
+          "2": {
+            "Display": "No, I do not consent"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID1",
+        "RecodeValues": {
+          "1": "1",
+          "2": "0"
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID23",
+      "SecondaryAttribute": "ABOUT THIS SURVEY: In this survey, \"AI\" means modern AI tools and agents. This i",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "ABOUT THIS SURVEY: In this survey, \"AI\" means modern AI tools and agents. This includes both generative AI assistants (such as ChatGPT, Claude, and Copilot) and agentic AI workflows and agents. When a question says \"AI\", it refers to all of these.",
+        "DataExportTag": "AI_DEFINITION",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "ABOUT THIS SURVEY: In this survey, \"AI\" means modern AI tools and agents. This i",
+        "QuestionID": "QID23",
+        "Language": [],
+        "NextChoiceId": 1,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID2",
+      "SecondaryAttribute": "Please answer Yes or No to each eligibility question below.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please answer Yes or No to each eligibility question below.",
+        "DataExportTag": "SCR_BIN",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Please answer Yes or No to each eligibility question below.",
+        "Choices": {
+          "1": {
+            "Display": "Do you currently reside in the United States and are you at least 18 years old?"
+          },
+          "2": {
+            "Display": "Are you currently employed full-time (30 or more hours per week)?"
+          },
+          "3": {
+            "Display": "Is your work primarily knowledge, professional, technical, analytical, creative, or managerial work?"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "SCR_US",
+          "2": "SCR_FT",
+          "3": "SCR_KNOW"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "Yes"
+          },
+          "2": {
+            "Display": "No"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID2",
+        "RecodeValues": {
+          "1": "1",
+          "2": "0"
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 3
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID4",
+      "SecondaryAttribute": "How often do you use AI tools (such as ChatGPT, Claude, Copilot, Gemini, or AI w",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How often do you use AI tools (such as ChatGPT, Claude, Copilot, Gemini, or AI workflow agents) as part of your work?",
+        "DataExportTag": "SCR_AIFREQ",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "How often do you use AI tools (such as ChatGPT, Claude, Copilot, Gemini, or AI w",
+        "Choices": {
+          "1": {
+            "Display": "Never"
+          },
+          "2": {
+            "Display": "Less than once a week"
+          },
+          "3": {
+            "Display": "Several times a week"
+          },
+          "4": {
+            "Display": "Once a day"
+          },
+          "5": {
+            "Display": "Multiple times a day"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID4",
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID5",
+      "SecondaryAttribute": "Please indicate your agreement with each statement about AI in your work.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please indicate your agreement with each statement about AI in your work.",
+        "DataExportTag": "SCR_ATT",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Please indicate your agreement with each statement about AI in your work.",
+        "Choices": {
+          "1": {
+            "Display": "Overall, I view AI favorably as a part of my work."
+          },
+          "2": {
+            "Display": "I feel comfortable and competent using AI in my work."
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "SCR_PRO",
+          "2": "SCR_AWCI"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - Strongly disagree"
+          },
+          "2": {
+            "Display": "2 - Disagree"
+          },
+          "3": {
+            "Display": "3 - Neither agree nor disagree"
+          },
+          "4": {
+            "Display": "4 - Agree"
+          },
+          "5": {
+            "Display": "5 - Strongly agree"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "ON",
+            "ForceResponseType": "ON",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID5",
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID7",
+      "SecondaryAttribute": "Please rate your agreement with each statement about how AI affects your work.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please rate your agreement with each statement about how AI affects your work.",
+        "DataExportTag": "BEN",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Please rate your agreement with each statement about how AI affects your work.",
+        "Choices": {
+          "1": {
+            "Display": "Using AI consistently saves me time on routine work tasks."
+          },
+          "2": {
+            "Display": "AI helps me finish my work noticeably faster than I was able to without it."
+          },
+          "3": {
+            "Display": "AI frees up multiple hours in my typical workweek that used to go to manual work."
+          },
+          "4": {
+            "Display": "AI enables me to take on types of work I could not realistically do on my own before."
+          },
+          "5": {
+            "Display": "Using AI improves the quality or depth of what I can produce at work."
+          },
+          "6": {
+            "Display": "AI expands the range of problems I am able to solve in my role."
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "BEN_TIME_1",
+          "2": "BEN_TIME_2",
+          "3": "BEN_TIME_3",
+          "4": "BEN_CAP_1",
+          "5": "BEN_CAP_2",
+          "6": "BEN_CAP_3"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - Strongly disagree"
+          },
+          "2": {
+            "Display": "2 - Disagree"
+          },
+          "3": {
+            "Display": "3 - Neither agree nor disagree"
+          },
+          "4": {
+            "Display": "4 - Agree"
+          },
+          "5": {
+            "Display": "5 - Strongly agree"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID7",
+        "Randomization": {
+          "Type": "All"
+        },
+        "Language": [],
+        "NextChoiceId": 7,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID8",
+      "SecondaryAttribute": "Thinking about the PAST MONTH at work, how often did each of the following occur",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Thinking about the PAST MONTH at work, how often did each of the following occur?",
+        "DataExportTag": "TR",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Thinking about the PAST MONTH at work, how often did each of the following occur",
+        "Choices": {
+          "1": {
+            "Display": "When AI saved you time on a task in the past month, how often did you replace that time with specific other work?"
+          },
+          "2": {
+            "Display": "In the past month, how often did you set higher daily or weekly output goals for yourself because you had AI available?"
+          },
+          "3": {
+            "Display": "In the past month, how often was time you saved using AI absorbed by additional requests or higher output expectations from your workplace?"
+          },
+          "4": {
+            "Display": "In the past month, how often did you feel an expectation at work, whether stated directly or unspoken, to deliver more because AI tools are available?"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "TR_INT_1",
+          "2": "TR_INT_2",
+          "3": "TR_EXT_1",
+          "4": "TR_EXT_2"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - Never"
+          },
+          "2": {
+            "Display": "2 - Rarely"
+          },
+          "3": {
+            "Display": "3 - Sometimes"
+          },
+          "4": {
+            "Display": "4 - Often"
+          },
+          "5": {
+            "Display": "5 - Very often"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID8",
+        "Randomization": {
+          "Type": "All"
+        },
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID9",
+      "SecondaryAttribute": "Thinking about the PAST MONTH at work, how often did you manage parallel AI work",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Thinking about the PAST MONTH at work, how often did you manage parallel AI workflows?",
+        "DataExportTag": "PA",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Thinking about the PAST MONTH at work, how often did you manage parallel AI work",
+        "Choices": {
+          "1": {
+            "Display": "In the past month, how often did you run or monitor multiple AI chats, workflows, or agents at the same time?"
+          },
+          "2": {
+            "Display": "In the past month, how often did you switch back and forth between several active AI-assisted workstreams within the same hour?"
+          },
+          "3": {
+            "Display": "In the past month, how often did managing parallel AI outputs feel like supervising several unfinished tasks at once?"
+          },
+          "4": {
+            "Display": "In the past month, how often did you jump from one AI-assisted project to another before finishing or refining the first one?"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "PA_1",
+          "2": "PA_2",
+          "3": "PA_3",
+          "4": "PA_4"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - Never"
+          },
+          "2": {
+            "Display": "2 - Rarely"
+          },
+          "3": {
+            "Display": "3 - Sometimes"
+          },
+          "4": {
+            "Display": "4 - Often"
+          },
+          "5": {
+            "Display": "5 - Very often"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID9",
+        "Randomization": {
+          "Type": "All"
+        },
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID10",
+      "SecondaryAttribute": "Thinking about the PAST MONTH outside your regular work hours, how often did eac",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Thinking about the PAST MONTH outside your regular work hours, how often did each happen?",
+        "DataExportTag": "OH",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Thinking about the PAST MONTH outside your regular work hours, how often did eac",
+        "Choices": {
+          "1": {
+            "Display": "In the past month, how often did you send a quick prompt or kick off an AI work task outside your regular work hours?"
+          },
+          "2": {
+            "Display": "In the past month, how often did you check on or follow up with an AI work task during meals, family time, or personal downtime?"
+          },
+          "3": {
+            "Display": "In the past month, how often did you use your phone or computer to start or adjust an AI work task while off the clock?"
+          },
+          "4": {
+            "Display": "In the past month, how often did you check on an AI work task running in the background after your workday ended?"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "OH_1",
+          "2": "OH_2",
+          "3": "OH_3",
+          "4": "OH_4"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - Never"
+          },
+          "2": {
+            "Display": "2 - Rarely"
+          },
+          "3": {
+            "Display": "3 - Sometimes"
+          },
+          "4": {
+            "Display": "4 - Often"
+          },
+          "5": {
+            "Display": "5 - Very often"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID10",
+        "Randomization": {
+          "Type": "All"
+        },
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID11",
+      "SecondaryAttribute": "Work Intensification (IDS, Kubicek et al., 2015, doi:10.1080/1359432X.2014.97916",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Work Intensification (IDS, Kubicek et al., 2015, doi:10.1080/1359432X.2014.979160 - INSERT OFFICIAL 5 ITEMS WITH THE OFFICIAL \"In the last five years...\" STEM AFTER CONFIRMING PERMISSION). Note for participants: If you have been in your current job for less than five years, please answer about the time since you started your current job.",
+        "DataExportTag": "IDS",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Work Intensification (IDS, Kubicek et al., 2015, doi:10.1080/1359432X.2014.97916",
+        "Choices": {
+          "1": {
+            "Display": "[CONFIRM PERMISSION] IDS Work Intensification Item 1"
+          },
+          "2": {
+            "Display": "[CONFIRM PERMISSION] IDS Work Intensification Item 2"
+          },
+          "3": {
+            "Display": "[CONFIRM PERMISSION] IDS Work Intensification Item 3"
+          },
+          "4": {
+            "Display": "[CONFIRM PERMISSION] IDS Work Intensification Item 4"
+          },
+          "5": {
+            "Display": "[CONFIRM PERMISSION] IDS Work Intensification Item 5"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "IDS_1",
+          "2": "IDS_2",
+          "3": "IDS_3",
+          "4": "IDS_4",
+          "5": "IDS_5"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - No, not at all"
+          },
+          "2": {
+            "Display": "2 - Slightly"
+          },
+          "3": {
+            "Display": "3 - Moderately"
+          },
+          "4": {
+            "Display": "4 - Mostly"
+          },
+          "5": {
+            "Display": "5 - Yes, completely"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID11",
+        "Randomization": {
+          "Type": "All"
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID17",
+      "SecondaryAttribute": "Data quality check: To show you are reading carefully, please select '4 - Often'",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Data quality check: To show you are reading carefully, please select '4 - Often' for this question.",
+        "DataExportTag": "ATTN_1",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Data quality check: To show you are reading carefully, please select '4 - Often'",
+        "Choices": {
+          "1": {
+            "Display": "1 - Never"
+          },
+          "2": {
+            "Display": "2 - Rarely"
+          },
+          "3": {
+            "Display": "3 - Sometimes"
+          },
+          "4": {
+            "Display": "4 - Often"
+          },
+          "5": {
+            "Display": "5 - Very often"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID17",
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID12",
+      "SecondaryAttribute": "Psychological Detachment (REQ, Sonnentag & Fritz, 2007, doi:10.1037/1076-8998.12",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Psychological Detachment (REQ, Sonnentag & Fritz, 2007, doi:10.1037/1076-8998.12.3.204 - INSERT OFFICIAL 4 ITEMS AND CONFIRM EXACT MIDDLE-POINT PRESENTATION AGAINST LICENSED SCALE COPY). During time after work...",
+        "DataExportTag": "REQ",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Psychological Detachment (REQ, Sonnentag & Fritz, 2007, doi:10.1037/1076-8998.12",
+        "Choices": {
+          "1": {
+            "Display": "[CONFIRM PERMISSION] REQ Psychological Detachment Item 1"
+          },
+          "2": {
+            "Display": "[CONFIRM PERMISSION] REQ Psychological Detachment Item 2"
+          },
+          "3": {
+            "Display": "[CONFIRM PERMISSION] REQ Psychological Detachment Item 3"
+          },
+          "4": {
+            "Display": "[CONFIRM PERMISSION] REQ Psychological Detachment Item 4"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "REQ_1",
+          "2": "REQ_2",
+          "3": "REQ_3",
+          "4": "REQ_4"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - I do not agree at all"
+          },
+          "2": {
+            "Display": "2 - 2"
+          },
+          "3": {
+            "Display": "3 - 3"
+          },
+          "4": {
+            "Display": "4 - 4"
+          },
+          "5": {
+            "Display": "5 - I fully agree"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID12",
+        "Randomization": {
+          "Type": "All"
+        },
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID13",
+      "SecondaryAttribute": "Boundary Control (Kossek et al., 2012, doi:10.1016/j.jvb.2012.04.003 - INSERT OF",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Boundary Control (Kossek et al., 2012, doi:10.1016/j.jvb.2012.04.003 - INSERT OFFICIAL 3 ITEMS AFTER CONFIRMING PERMISSION).",
+        "DataExportTag": "BC",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Boundary Control (Kossek et al., 2012, doi:10.1016/j.jvb.2012.04.003 - INSERT OF",
+        "Choices": {
+          "1": {
+            "Display": "[CONFIRM PERMISSION] Kossek Boundary Control Item 1"
+          },
+          "2": {
+            "Display": "[CONFIRM PERMISSION] Kossek Boundary Control Item 2"
+          },
+          "3": {
+            "Display": "[CONFIRM PERMISSION] Kossek Boundary Control Item 3"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "BC_1",
+          "2": "BC_2",
+          "3": "BC_3"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - Strongly disagree"
+          },
+          "2": {
+            "Display": "2 - Disagree"
+          },
+          "3": {
+            "Display": "3 - Neither agree nor disagree"
+          },
+          "4": {
+            "Display": "4 - Agree"
+          },
+          "5": {
+            "Display": "5 - Strongly agree"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID13",
+        "Randomization": {
+          "Type": "All"
+        },
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID14",
+      "SecondaryAttribute": "The following statements are about how you experience your work. Please indicate",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "The following statements are about how you experience your work. Please indicate how often each statement applies to you. (BAT-12, Schaufeli et al., 2020, doi:10.3390/ijerph17249495 - INSERT OFFICIAL 12 ITEMS MAPPED BY SUBSCALE CONTENT, NOT RAW ROW NUMBER, BECAUSE ENGLISH SHORT-FORM AND MANUAL TABLE 33 DIFFER ON CI/EI ORDER.)",
+        "DataExportTag": "BAT",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "The following statements are about how you experience your work. Please indicate",
+        "Choices": {
+          "1": {
+            "Display": "BAT-12 Exhaustion Item 1 (map by official subscale wording)"
+          },
+          "2": {
+            "Display": "BAT-12 Exhaustion Item 2 (map by official subscale wording)"
+          },
+          "3": {
+            "Display": "BAT-12 Exhaustion Item 3 (map by official subscale wording)"
+          },
+          "4": {
+            "Display": "BAT-12 Mental Distance Item 1 (map by official subscale wording)"
+          },
+          "5": {
+            "Display": "BAT-12 Mental Distance Item 2 (map by official subscale wording)"
+          },
+          "6": {
+            "Display": "BAT-12 Mental Distance Item 3 (map by official subscale wording)"
+          },
+          "7": {
+            "Display": "BAT-12 Cognitive Impairment Item 1 (map by official subscale wording)"
+          },
+          "8": {
+            "Display": "BAT-12 Cognitive Impairment Item 2 (map by official subscale wording)"
+          },
+          "9": {
+            "Display": "BAT-12 Cognitive Impairment Item 3 (map by official subscale wording)"
+          },
+          "10": {
+            "Display": "BAT-12 Emotional Impairment Item 1 (map by official subscale wording)"
+          },
+          "11": {
+            "Display": "BAT-12 Emotional Impairment Item 2 (map by official subscale wording)"
+          },
+          "12": {
+            "Display": "BAT-12 Emotional Impairment Item 3 (map by official subscale wording)"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "BAT_EX_1",
+          "2": "BAT_EX_2",
+          "3": "BAT_EX_3",
+          "4": "BAT_MD_1",
+          "5": "BAT_MD_2",
+          "6": "BAT_MD_3",
+          "7": "BAT_CI_1",
+          "8": "BAT_CI_2",
+          "9": "BAT_CI_3",
+          "10": "BAT_EI_1",
+          "11": "BAT_EI_2",
+          "12": "BAT_EI_3"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - Never"
+          },
+          "2": {
+            "Display": "2 - Rarely"
+          },
+          "3": {
+            "Display": "3 - Sometimes"
+          },
+          "4": {
+            "Display": "4 - Often"
+          },
+          "5": {
+            "Display": "5 - Always"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID14",
+        "Randomization": {
+          "Type": "All"
+        },
+        "Language": [],
+        "NextChoiceId": 13,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID15",
+      "SecondaryAttribute": "Over the last 2 weeks, how often have you been bothered by any of the following ",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Over the last 2 weeks, how often have you been bothered by any of the following problems? (PHQ-8, Kroenke et al., 2009, doi:10.1016/j.jad.2008.06.026; omits self-harm item - INSERT OFFICIAL 8 ITEMS.)",
+        "DataExportTag": "PHQ",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Over the last 2 weeks, how often have you been bothered by any of the following ",
+        "Choices": {
+          "1": {
+            "Display": "PHQ-8 Item 1 (insert official wording)"
+          },
+          "2": {
+            "Display": "PHQ-8 Item 2 (insert official wording)"
+          },
+          "3": {
+            "Display": "PHQ-8 Item 3 (insert official wording)"
+          },
+          "4": {
+            "Display": "PHQ-8 Item 4 (insert official wording)"
+          },
+          "5": {
+            "Display": "PHQ-8 Item 5 (insert official wording)"
+          },
+          "6": {
+            "Display": "PHQ-8 Item 6 (insert official wording)"
+          },
+          "7": {
+            "Display": "PHQ-8 Item 7 (insert official wording)"
+          },
+          "8": {
+            "Display": "PHQ-8 Item 8 (insert official wording)"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "PHQ_1",
+          "2": "PHQ_2",
+          "3": "PHQ_3",
+          "4": "PHQ_4",
+          "5": "PHQ_5",
+          "6": "PHQ_6",
+          "7": "PHQ_7",
+          "8": "PHQ_8"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "0 - Not at all"
+          },
+          "2": {
+            "Display": "1 - Several days"
+          },
+          "3": {
+            "Display": "2 - More than half the days"
+          },
+          "4": {
+            "Display": "3 - Nearly every day"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID15",
+        "RecodeValues": {
+          "1": "0",
+          "2": "1",
+          "3": "2",
+          "4": "3"
+        },
+        "Language": [],
+        "NextChoiceId": 9,
+        "NextAnswerId": 5
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID16",
+      "SecondaryAttribute": "Quantitative Workload Inventory (QWI, Spector & Jex, 1998, doi:10.1037/1076-8998",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Quantitative Workload Inventory (QWI, Spector & Jex, 1998, doi:10.1037/1076-8998.3.4.356 - INSERT OFFICIAL 5 ITEMS AFTER CONFIRMING FREE-USE ATTRIBUTION TERMS).",
+        "DataExportTag": "QWI",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Quantitative Workload Inventory (QWI, Spector & Jex, 1998, doi:10.1037/1076-8998",
+        "Choices": {
+          "1": {
+            "Display": "[CONFIRM TERMS] QWI Item 1"
+          },
+          "2": {
+            "Display": "[CONFIRM TERMS] QWI Item 2"
+          },
+          "3": {
+            "Display": "[CONFIRM TERMS] QWI Item 3"
+          },
+          "4": {
+            "Display": "[CONFIRM TERMS] QWI Item 4"
+          },
+          "5": {
+            "Display": "[CONFIRM TERMS] QWI Item 5"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "QWI_1",
+          "2": "QWI_2",
+          "3": "QWI_3",
+          "4": "QWI_4",
+          "5": "QWI_5"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - Less than once per month or never"
+          },
+          "2": {
+            "Display": "2 - Once or twice per month"
+          },
+          "3": {
+            "Display": "3 - Once or twice per week"
+          },
+          "4": {
+            "Display": "4 - Once or twice per day"
+          },
+          "5": {
+            "Display": "5 - Several times per day"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID16",
+        "Randomization": {
+          "Type": "All"
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID18",
+      "SecondaryAttribute": "Techno-Overload (Ragu-Nathan et al., 2008, doi:10.1287/isre.1070.0165 - INSERT O",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Techno-Overload (Ragu-Nathan et al., 2008, doi:10.1287/isre.1070.0165 - INSERT OFFICIAL 5 ITEMS AFTER CONFIRMING PERMISSION).",
+        "DataExportTag": "TECH",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Techno-Overload (Ragu-Nathan et al., 2008, doi:10.1287/isre.1070.0165 - INSERT O",
+        "Choices": {
+          "1": {
+            "Display": "[CONFIRM PERMISSION] Techno-Overload Item 1"
+          },
+          "2": {
+            "Display": "[CONFIRM PERMISSION] Techno-Overload Item 2"
+          },
+          "3": {
+            "Display": "[CONFIRM PERMISSION] Techno-Overload Item 3"
+          },
+          "4": {
+            "Display": "[CONFIRM PERMISSION] Techno-Overload Item 4"
+          },
+          "5": {
+            "Display": "[CONFIRM PERMISSION] Techno-Overload Item 5"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "TECH_1",
+          "2": "TECH_2",
+          "3": "TECH_3",
+          "4": "TECH_4",
+          "5": "TECH_5"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - Strongly disagree"
+          },
+          "2": {
+            "Display": "2 - Disagree"
+          },
+          "3": {
+            "Display": "3 - Neither agree nor disagree"
+          },
+          "4": {
+            "Display": "4 - Agree"
+          },
+          "5": {
+            "Display": "5 - Strongly agree"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID18",
+        "Randomization": {
+          "Type": "All"
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID25",
+      "SecondaryAttribute": "Describe yourself as you generally are now, not as you wish to be in the future.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Describe yourself as you generally are now, not as you wish to be in the future. Indicate how accurately each statement describes you (Mini-IPIP Neuroticism, Donnellan et al., 2006; public-domain IPIP items).",
+        "DataExportTag": "NEUR",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Describe yourself as you generally are now, not as you wish to be in the future.",
+        "Choices": {
+          "1": {
+            "Display": "Have frequent mood swings."
+          },
+          "2": {
+            "Display": "Am relaxed most of the time."
+          },
+          "3": {
+            "Display": "Get upset easily."
+          },
+          "4": {
+            "Display": "Seldom feel blue."
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "NEUR_1",
+          "2": "NEUR_2",
+          "3": "NEUR_3",
+          "4": "NEUR_4"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - Very Inaccurate"
+          },
+          "2": {
+            "Display": "2 - Moderately Inaccurate"
+          },
+          "3": {
+            "Display": "3 - Neither Inaccurate nor Accurate"
+          },
+          "4": {
+            "Display": "4 - Moderately Accurate"
+          },
+          "5": {
+            "Display": "5 - Very Accurate"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID25",
+        "Randomization": {
+          "Type": "All"
+        },
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID19",
+      "SecondaryAttribute": "Job Controls (WDQ autonomy, Morgeson & Humphrey, 2006, 3 items; Job Insecurity S",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Job Controls (WDQ autonomy, Morgeson & Humphrey, 2006, 3 items; Job Insecurity Scale, De Witte, 2000, as evaluated by Vander Elst, De Witte, & De Cuyper, 2014, 2-item subset - CONFIRM EXACT SUBSET ITEMS, REVERSE KEYS, AND TERMS BEFORE PILOT).",
+        "DataExportTag": "JOB_CTRL",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Job Controls (WDQ autonomy, Morgeson & Humphrey, 2006, 3 items; Job Insecurity S",
+        "Choices": {
+          "1": {
+            "Display": "[CONFIRM TERMS & EXACT ITEM] WDQ Autonomy Item 1"
+          },
+          "2": {
+            "Display": "[CONFIRM TERMS & EXACT ITEM] WDQ Autonomy Item 2"
+          },
+          "3": {
+            "Display": "[CONFIRM TERMS & EXACT ITEM] WDQ Autonomy Item 3"
+          },
+          "4": {
+            "Display": "[CONFIRM TERMS & EXACT ITEM] Job Insecurity Item 1"
+          },
+          "5": {
+            "Display": "[CONFIRM TERMS & EXACT ITEM] Job Insecurity Item 2"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "JCTRL_1",
+          "2": "JCTRL_2",
+          "3": "JCTRL_3",
+          "4": "JINSEC_1",
+          "5": "JINSEC_2"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "1 - Strongly disagree"
+          },
+          "2": {
+            "Display": "2 - Disagree"
+          },
+          "3": {
+            "Display": "3 - Neither agree nor disagree"
+          },
+          "4": {
+            "Display": "4 - Agree"
+          },
+          "5": {
+            "Display": "5 - Strongly agree"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID19",
+        "Randomization": {
+          "Type": "All"
+        },
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 6
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID20",
+      "SecondaryAttribute": "Data quality check: Please select '2 - Disagree' for this item.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Data quality check: Please select '2 - Disagree' for this item.",
+        "DataExportTag": "ATTN_2",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Data quality check: Please select '2 - Disagree' for this item.",
+        "Choices": {
+          "1": {
+            "Display": "1 - Strongly disagree"
+          },
+          "2": {
+            "Display": "2 - Disagree"
+          },
+          "3": {
+            "Display": "3 - Neither agree nor disagree"
+          },
+          "4": {
+            "Display": "4 - Agree"
+          },
+          "5": {
+            "Display": "5 - Strongly agree"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID20",
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID21",
+      "SecondaryAttribute": "Please enter whole numbers for the three work and demographic questions below.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please enter whole numbers for the three work and demographic questions below.",
+        "DataExportTag": "NUM_CONTEXT",
+        "QuestionType": "TE",
+        "Selector": "FORM",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Please enter whole numbers for the three work and demographic questions below.",
+        "Choices": {
+          "1": {
+            "Display": "In a typical week, how many hours do you work in total?",
+            "InputHeight": 28,
+            "InputWidth": 120,
+            "TextEntry": "on",
+            "TextEntryLength": "Short",
+            "TextEntryValidation": "ValidNumber"
+          },
+          "2": {
+            "Display": "During your busiest periods in a typical workweek, how many AI chats, workflows, or agents do you actively run at the same time? (Enter 1 if usually one at a time.)",
+            "InputHeight": 28,
+            "InputWidth": 120,
+            "TextEntry": "on",
+            "TextEntryLength": "Short",
+            "TextEntryValidation": "ValidNumber"
+          },
+          "3": {
+            "Display": "What is your age in years?",
+            "InputHeight": 28,
+            "InputWidth": 120,
+            "TextEntry": "on",
+            "TextEntryLength": "Short",
+            "TextEntryValidation": "ValidNumber"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID21",
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID26",
+      "SecondaryAttribute": "Please answer No or Yes to each question about your role.",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Please answer No or Yes to each question about your role.",
+        "DataExportTag": "WORK_BIN",
+        "QuestionType": "Matrix",
+        "Selector": "Likert",
+        "SubSelector": "SingleAnswer",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText",
+          "TextPosition": "inline"
+        },
+        "QuestionDescription": "Please answer No or Yes to each question about your role.",
+        "Choices": {
+          "1": {
+            "Display": "Do you directly supervise other employees?"
+          },
+          "2": {
+            "Display": "Does your employer require or formally expect you to use AI in your work?"
+          }
+        },
+        "ChoiceDataExportTags": {
+          "1": "SUPERVISOR",
+          "2": "AI_MANDATE"
+        },
+        "ChoiceOrder": [
+          "1",
+          "2"
+        ],
+        "Answers": {
+          "1": {
+            "Display": "No"
+          },
+          "2": {
+            "Display": "Yes"
+          }
+        },
+        "AnswerOrder": [
+          "1",
+          "2"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID26",
+        "RecodeValues": {
+          "1": "0",
+          "2": "1"
+        },
+        "Language": [],
+        "NextChoiceId": 3,
+        "NextAnswerId": 3
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID27",
+      "SecondaryAttribute": "Which category best describes your occupation?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Which category best describes your occupation?",
+        "DataExportTag": "OCC_GROUP",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Which category best describes your occupation?",
+        "Choices": {
+          "1": {
+            "Display": "Technology / Engineering"
+          },
+          "2": {
+            "Display": "Business / Finance"
+          },
+          "3": {
+            "Display": "Analytics / Research"
+          },
+          "4": {
+            "Display": "Creative / Marketing"
+          },
+          "5": {
+            "Display": "Healthcare, Legal, or Other"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID27",
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID28",
+      "SecondaryAttribute": "On a typical workday, how much of your work involves using AI?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "On a typical workday, how much of your work involves using AI?",
+        "DataExportTag": "AI_INTENSITY",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "On a typical workday, how much of your work involves using AI?",
+        "Choices": {
+          "1": {
+            "Display": "1 - Very little"
+          },
+          "2": {
+            "Display": "2 - A little"
+          },
+          "3": {
+            "Display": "3 - A moderate amount"
+          },
+          "4": {
+            "Display": "4 - A lot"
+          },
+          "5": {
+            "Display": "5 - Almost all of my work"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID28",
+        "Language": [],
+        "NextChoiceId": 6,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID32",
+      "SecondaryAttribute": "How do you describe your gender?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How do you describe your gender?",
+        "DataExportTag": "GENDER",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "How do you describe your gender?",
+        "Choices": {
+          "1": {
+            "Display": "Woman"
+          },
+          "2": {
+            "Display": "Man"
+          },
+          "3": {
+            "Display": "Non-binary or another gender"
+          },
+          "4": {
+            "Display": "Prefer not to say"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID32",
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID33",
+      "SecondaryAttribute": "What was your approximate total annual personal income from work before taxes la",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "What was your approximate total annual personal income from work before taxes last year?",
+        "DataExportTag": "INCOME",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "What was your approximate total annual personal income from work before taxes la",
+        "Choices": {
+          "1": {
+            "Display": "Less than $50,000"
+          },
+          "2": {
+            "Display": "$50,000 to $74,999"
+          },
+          "3": {
+            "Display": "$75,000 to $99,999"
+          },
+          "4": {
+            "Display": "$100,000 to $149,999"
+          },
+          "5": {
+            "Display": "$150,000 or more"
+          },
+          "6": {
+            "Display": "Prefer not to say"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID33",
+        "Language": [],
+        "NextChoiceId": 7,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID34",
+      "SecondaryAttribute": "Which best describes where you usually work?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "Which best describes where you usually work?",
+        "DataExportTag": "REMOTE",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "Which best describes where you usually work?",
+        "Choices": {
+          "1": {
+            "Display": "Fully remote"
+          },
+          "2": {
+            "Display": "Hybrid"
+          },
+          "3": {
+            "Display": "Fully on-site"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID34",
+        "Language": [],
+        "NextChoiceId": 4,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID35",
+      "SecondaryAttribute": "How long have you worked in your current job?",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "How long have you worked in your current job?",
+        "DataExportTag": "TENURE",
+        "QuestionType": "MC",
+        "Selector": "SAVR",
+        "SubSelector": "TX",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "How long have you worked in your current job?",
+        "Choices": {
+          "1": {
+            "Display": "Less than 1 year"
+          },
+          "2": {
+            "Display": "1 to 2 years"
+          },
+          "3": {
+            "Display": "3 to 4 years"
+          },
+          "4": {
+            "Display": "5 or more years"
+          }
+        },
+        "ChoiceOrder": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "Validation": {
+          "Settings": {
+            "ForceResponse": "OFF",
+            "ForceResponseType": "OFF",
+            "Type": "None"
+          }
+        },
+        "QuestionID": "QID35",
+        "Language": [],
+        "NextChoiceId": 5,
+        "NextAnswerId": 1
+      }
+    },
+    {
+      "SurveyID": "SV_PLACEHOLDER0000",
+      "Element": "SQ",
+      "PrimaryAttribute": "QID22",
+      "SecondaryAttribute": "DEBRIEF, SUPPORT RESOURCES & PROLIFIC COMPLETION CODE: Thank you for participati",
+      "TertiaryAttribute": null,
+      "Payload": {
+        "QuestionText": "DEBRIEF, SUPPORT RESOURCES & PROLIFIC COMPLETION CODE: Thank you for participating. This survey is a research questionnaire. It is not a clinical assessment and it does not provide a diagnosis. Because this survey asked about work stress and mood, support is available if you would like it. If you are in crisis or thinking about suicide, call or text 988 in the United States to reach the 988 Suicide & Crisis Lifeline (free, confidential, 24/7). You can also text HOME to 741741 to reach the Crisis Text Line (free, confidential, 24/7). For mental health or substance use treatment referrals, call the SAMHSA National Helpline at 1-800-662-4357 (free, confidential, 24/7). Questions about this study: Principal Investigator Aby Abraham, [PI CONTACT EMAIL - INSERT BEFORE LAUNCH]. Questions about your rights as a research participant: [IRB NAME AND CONTACT - INSERT AFTER IRB DETERMINATION]. IMPORTANT: Click Next below to submit your responses. Your Prolific completion code will appear on the final confirmation screen after submission.",
+        "DataExportTag": "DEBRIEF",
+        "QuestionType": "DB",
+        "Selector": "TB",
+        "Configuration": {
+          "QuestionDescriptionOption": "UseText"
+        },
+        "QuestionDescription": "DEBRIEF, SUPPORT RESOURCES & PROLIFIC COMPLETION CODE: Thank you for participati",
+        "QuestionID": "QID22",
+        "Language": [],
+        "NextChoiceId": 1,
+        "NextAnswerId": 1
+      }
+    }
+  ]
+}

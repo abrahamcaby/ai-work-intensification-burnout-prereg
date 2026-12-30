@@ -1,0 +1,11 @@
+step,rule,excluded,remaining
+0.0,Raw Qualtrics rows (including preview/test rows),0,328
+0.5,Qualtrics Preview/Test rows (Status 1 or 2),3,325
+0.75,Missing or blank PROLIFIC_PID,0,325
+1.0,Duplicate PROLIFIC_PID (keep earliest eligible complete submission),2,323
+1.5,No affirmative informed consent (CONSENT != 1),1,322
+2.0,Ineligible per screener (US/FT/Knowledge/AI freq/PRO/AWCI),21,301
+3.0,Incomplete primary predictor (AIBC) or outcome (BAT-12),6,295
+4.0,Failed instructed-response attention check (ATTN_1 or ATTN_2),11,284
+5.0,"Speeder (duration < fixed cutoff 344.0s; placeholder, to be locked from timing pilot)",8,276
+6.0,Straight-liner (zero variance on BAT-12 or AI behavioral items),7,269

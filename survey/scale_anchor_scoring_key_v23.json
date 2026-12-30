@@ -1,0 +1,133 @@
+{
+  "version": "v23.2-freeplan-29Q",
+  "updated": "2026-12-28",
+  "scales": {
+    "BAT-12": {
+      "source": "Schaufeli, Desart, & De Witte (2020), doi:10.3390/ijerph17249495",
+      "stem": "The following statements are about how you experience your work. Please indicate how often each statement applies to you.",
+      "anchors": [
+        "1 - Never",
+        "2 - Rarely",
+        "3 - Sometimes",
+        "4 - Often",
+        "5 - Always"
+      ],
+      "subscale_mapping": "Map by subscale content (EX: 3, MD: 3, CI: 3, EI: 3), NOT raw row number, because English short-form stars and Manual Table 33 present CI and EI in different orders.",
+      "bat9_sensitivity": "Study-specific sensitivity score excluding Cognitive Impairment (BAT_CI_1..3).",
+      "permission_status": "Free for non-commercial scientific research per burnoutassessmenttool.be terms; do not modify items."
+    },
+    "PHQ-8": {
+      "source": "Kroenke et al. (2009), doi:10.1016/j.jad.2008.06.026",
+      "stem": "Over the last 2 weeks, how often have you been bothered by any of the following problems?",
+      "anchors": [
+        "0 - Not at all",
+        "1 - Several days",
+        "2 - More than half the days",
+        "3 - Nearly every day"
+      ],
+      "recode": {
+        "1": "0",
+        "2": "1",
+        "3": "2",
+        "4": "3"
+      },
+      "scoring": "Sum 0-24 (pro-rated if >= 7 of 8 items answered).",
+      "permission_status": "No permission required to reproduce, translate, display or distribute (Pfizer PHQ Screeners)."
+    },
+    "QWI": {
+      "source": "Spector & Jex (1998), doi:10.1037/1076-8998.3.4.356",
+      "anchors": [
+        "1 - Less than once per month or never",
+        "2 - Once or twice per month",
+        "3 - Once or twice per week",
+        "4 - Once or twice per day",
+        "5 - Several times per day"
+      ],
+      "permission_status": "Free for non-commercial research with attribution, copyright notice, and sharing results with author (confirm before launch)."
+    },
+    "REQ_Detachment": {
+      "source": "Sonnentag & Fritz (2007), doi:10.1037/1076-8998.12.3.204",
+      "anchors": [
+        "1 - I do not agree at all",
+        "2 - 2",
+        "3 - 3",
+        "4 - 4",
+        "5 - I fully agree"
+      ],
+      "note": "Confirm exact middle-point presentation against original published scale copy and confirm permission before launch."
+    },
+    "IDS_WorkIntensification": {
+      "source": "Kubicek, Paskvan, & Korunka (2015), doi:10.1080/1359432X.2014.979160",
+      "stem": "Official 5-year stem retained with shorter-tenure instruction; treated as general convergent correlate.",
+      "anchors": [
+        "1 - No, not at all",
+        "2 - Slightly",
+        "3 - Moderately",
+        "4 - Mostly",
+        "5 - Yes, completely"
+      ],
+      "permission_status": "Confirm written permission before launch."
+    },
+    "Mini-IPIP_Neuroticism": {
+      "source": "Donnellan et al. (2006), doi:10.1037/1040-3590.18.2.192",
+      "anchors": [
+        "1 - Very Inaccurate",
+        "2 - Moderately Inaccurate",
+        "3 - Neither Inaccurate nor Accurate",
+        "4 - Moderately Accurate",
+        "5 - Very Accurate"
+      ],
+      "reverse_keys": [
+        "NEUR_2",
+        "NEUR_4"
+      ],
+      "permission_status": "Public-domain IPIP items; already inserted."
+    },
+    "Job_Controls_WDQ_JIS": {
+      "source": "Morgeson & Humphrey (2006), doi:10.1037/0021-9010.91.6.1321; Vander Elst, De Witte, & De Cuyper (2014), doi:10.1080/1359432X.2012.745989",
+      "anchors": [
+        "1 - Strongly disagree",
+        "2 - Disagree",
+        "3 - Neither agree nor disagree",
+        "4 - Agree",
+        "5 - Strongly agree"
+      ],
+      "permission_status": "Exact WDQ autonomy facet/3-item subset, exact 2 JIS items, reverse keys, and written permissions remain open before pilot."
+    }
+  },
+  "tenure_note": "Job tenure (QID35): 1 = Less than 1 year, 2 = 1 to 2 years, 3 = 3 to 4 years, 4 = 5 or more years. The categories 3 to 4 years and 5 or more years replace the earlier 3 to 5 years and more than 5 years, allowing respondents with less than 5 years in their current job to be distinguished.",
+  "numeric_category_codes_mapped_in_python": {
+    "OCC_GROUP": {
+      "1": "Tech_Engineering",
+      "2": "Business_Finance",
+      "3": "Analytics_Research",
+      "4": "Creative_Marketing",
+      "5": "Healthcare_Legal_Other"
+    },
+    "GENDER": {
+      "1": "Woman",
+      "2": "Man",
+      "3": "Nonbinary_Other",
+      "4": "Prefer_not_to_say"
+    },
+    "INCOME": {
+      "1": "Under_50k",
+      "2": "50k_75k",
+      "3": "75k_100k",
+      "4": "100k_150k",
+      "5": "150k_plus",
+      "6": "Prefer_not_to_say"
+    },
+    "REMOTE": {
+      "1": "Remote",
+      "2": "Hybrid",
+      "3": "Onsite"
+    },
+    "TENURE": {
+      "1": "Under_1yr",
+      "2": "1_to_2yr",
+      "3": "3_to_4yr",
+      "4": "5_or_more_yr"
+    }
+  }
+}

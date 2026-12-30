@@ -1,0 +1,18 @@
+model,tier,focal_predictor,n_analytic,beta_std,se_hc3,ci95_low,ci95_high,p_hc3,p_holm_tier2,wald_chi2,wald_df,b_unstd_outcome_per_1SD_predictor,b_unstd_ci95_low,b_unstd_ci95_high,outcome_unit,r2_total,unique_r2_focal,vif_focal,decision_rule_sesoi_010,data_status
+H1_Primary_BAT12,Tier 1 Primary,AIBC_z,269,0.4078,0.0624,0.2856,0.5301,0.0,,,,0.3174,0.2223,0.4126,BAT-12 points,0.5666,0.0813,2.046,Supported,SIMULATED_PIPELINE_TEST
+H2_Robustness_PlusBenefits,Tier 1b Robustness,AIBC_z,269,0.4116,0.0634,0.2873,0.5358,0.0,,,,0.3203,0.2236,0.417,BAT-12 points,0.5709,0.0827,2.049,Supported,SIMULATED_PIPELINE_TEST
+P1_inc_PlusTechnoOverload,Tier 2 Secondary,AIBC_z,269,0.3735,0.0682,0.2399,0.5072,0.0,0.0,,,0.2907,0.1867,0.3948,BAT-12 points,0.5698,0.0576,2.423,Secondary beta check: Supported,SIMULATED_PIPELINE_TEST
+PHQ8_Secondary_Outcome,Tier 2 Secondary,AIBC_z,269,0.1684,0.0715,0.0283,0.3085,0.018449,0.018449,,,0.7452,0.1254,1.3651,PHQ-8 points,0.4304,0.0139,2.046,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Mech_IDS_Intensification,"Tier 2 Convergent (IDS, 5-year stem)",AIBC_z,269,0.5036,0.0627,0.3807,0.6266,0.0,0.0,,,,,,,0.5165,0.124,2.046,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Mech_REQ_Detachment,Tier 2 Mechanism,AIBC_z,269,-0.4881,0.07,-0.6253,-0.3509,0.0,0.0,,,,,,,0.4153,0.1165,2.046,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Mech_BC_BoundaryControl,Tier 2 Mechanism,AIBC_z,269,-0.4134,0.0727,-0.5558,-0.2709,0.0,0.0,,,,,,,0.3962,0.0835,2.046,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Joint_IDS_coef_on_BAT12,Tier 2 Joint Individual Coef (unadjusted),IDS_WorkIntensification_z,269,0.1405,0.0636,0.0158,0.2651,0.027189,,,,,,,,0.5357,0.0115,1.717,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Joint_REQNonDet_coef_on_BAT12,Tier 2 Joint Individual Coef (unadjusted),REQ_NonDetachment_z,269,0.2088,0.0544,0.1021,0.3155,0.000125,,,,,,,,0.5357,0.0293,1.488,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Sens_H1_NoNeuroticism,Sensitivity,AIBC_z,269,0.4422,0.0721,0.301,0.5835,0.0,,,,0.3442,0.2342,0.4541,BAT-12 points,0.497,0.0964,2.029,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Sens_H2_NoNeuroticism,Sensitivity,AIBC_z,269,0.4459,0.0734,0.3021,0.5897,0.0,,,,0.347,0.2351,0.459,BAT-12 points,0.5009,0.0978,2.033,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Sens_H1_NoAIIntensity,Sensitivity,AIBC_z,269,0.3565,0.0549,0.2489,0.4641,0.0,,,,0.2774,0.1937,0.3612,BAT-12 points,0.5601,0.0774,1.642,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Sens_H1_BAT9,Sensitivity,AIBC_z,269,0.3967,0.0643,0.2707,0.5227,0.0,,,,0.305,0.2082,0.4019,BAT-9 points,0.557,0.0769,2.046,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Sens_H1_RetainStraightLiners,Sensitivity,AIBC_z,276,0.3405,0.0644,0.2142,0.4668,0.0,,,,0.2751,0.1731,0.3771,BAT-12 points,0.5497,0.059,1.966,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Exploratory_BlockOrder_MainEffect,Exploratory Order Check,BlockOrder_B,269,-0.1105,0.0904,-0.2878,0.0667,0.221636,,,,,,,,0.5666,0.0028,1.073,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Exploratory_AIBC_x_BlockOrder,Exploratory Order Check,AIBC_z:BlockOrder_B,269,0.1457,0.0846,-0.0201,0.3114,0.084976,,,,,,,,0.5717,0.0051,2.021,Secondary/Sensitivity (no SESOI verdict),SIMULATED_PIPELINE_TEST
+Joint_IDS_REQ_Wald,Tier 2 Joint Omnibus (Holm-adjusted),IDS_WorkIntensification_z + REQ_NonDetachment_z (2-df Wald),269,,,,,2e-06,5e-06,25.9177,2.0,,,,,0.5357,0.0503,,Secondary omnibus (no beta SESOI verdict),SIMULATED_PIPELINE_TEST
