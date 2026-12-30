@@ -56,4 +56,4 @@ Open **Survey Flow** and **Survey Options** and confirm each element:
 4. Confirm `analysis/output_preview/preview_validation_report.json` reports `"preview_validation_passed": true`.
 
 ## Status
-The QSF was imported into Qualtrics, and a 4-response preview export passed `--mode preview` schema validation on December 28, 2026. The preview export is not included in this repository. All data files in this repository are 100% simulated pre-registration pipeline test data.
+The QSF was imported into Qualtrics, and a 4-response preview export passed `--mode preview` schema validation on December 28, 2026. A de-identified copy of this preview export, with the Qualtrics `ResponseId` values blanked, is included as `analysis/data/qualtrics_preview_export_researcher_test_deidentified.csv`. It contains researcher-entered test responses only. The other data files in this repository are 100% simulated pre-registration pipeline test data.

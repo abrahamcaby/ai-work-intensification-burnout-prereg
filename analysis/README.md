@@ -1,6 +1,6 @@
 # Analysis Pipeline (v23 - Lean Validated Core)
 
-**SIMULATED DATA NOTICE:** Every dataset, table, and figure currently in `data/` and `output/` was generated from 100% synthetic data for pre-registration pipeline testing prior to IRB approval and human data collection. No real participant data exist in this repository.
+**SIMULATED DATA NOTICE:** The simulated datasets in `data/` and every table and figure in `output/` were generated from 100% synthetic data for pre-registration pipeline testing prior to IRB approval and human data collection. No real participant data exist in this repository. `data/qualtrics_preview_export_researcher_test_deidentified.csv` is a Qualtrics preview export of 4 researcher-entered test responses (not simulated, not from participants), with ResponseId values blanked.
 
 **Primary predictor:** AI Intensification and Boundary-Erosion Composite (AIBC), the unit-weighted mean of the standardized time-refill (TR), parallel AI (PA), and off-hours AI (OH) sub-scores.
 

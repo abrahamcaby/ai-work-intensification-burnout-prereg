@@ -1,0 +1,31 @@
+name: Pipeline checks
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - name: Install pinned requirements
+        run: pip install -r analysis/requirements.txt
+      - name: Generate simulated data
+        run: python analysis/01_generate_synthetic_qualtrics.py
+      - name: Run simulated analysis
+        run: python analysis/02_clean_and_analyze.py --mode synthetic
+      - name: Validate simulated known-answer preview file
+        run: python analysis/02_clean_and_analyze.py --mode preview --input analysis/data/preview_known_answer_test.csv
+      - name: Validate deposited researcher test preview export
+        run: python analysis/02_clean_and_analyze.py --mode preview --input analysis/data/qualtrics_preview_export_researcher_test_deidentified.csv
+      - name: Check preview validation passed
+        run: python -c "import json, sys; sys.exit(0 if json.load(open('analysis/output_preview/preview_validation_report.json'))['preview_validation_passed'] else 1)"
+      - name: Check simulated data and outputs match the committed files
+        run: git diff --exit-code -- analysis/data analysis/output

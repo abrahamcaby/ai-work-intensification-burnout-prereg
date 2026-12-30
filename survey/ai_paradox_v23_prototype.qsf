@@ -2,7 +2,7 @@
   "SurveyEntry": {
     "SurveyID": "SV_PLACEHOLDER0000",
     "SurveyName": "AI Work Paradox Study (v23 Lean Validated Core - 29 Qs Free-Plan Compatible)",
-    "SurveyDescription": "Lean Validated Core (Option A, ~15 min), consolidated to 29 question objects with on-screen Prolific completion codes (no redirects) to fit Qualtrics Free Account question/redirect limits without dropping any measures or altering Aby Abraham's approved wording. NOTE: Qualtrics Free Accounts cap total recorded responses at 500 per user; see QUALTRICS_IMPORT_GUIDE.md.",
+    "SurveyDescription": "Lean Validated Core (Option A, ~15 min), consolidated to 29 question objects with an on-screen completion code for the recruitment platform (no redirects) to fit Qualtrics Free Account question/redirect limits without dropping any measures or altering Aby Abraham's approved wording. NOTE: Qualtrics Free Accounts cap total recorded responses at 500 per user; see QUALTRICS_IMPORT_GUIDE.md.",
     "SurveyOwnerID": "UR_PLACEHOLDER0000",
     "SurveyBrandID": "BRAND_PLACEHOLDER",
     "SurveyLanguage": "EN",

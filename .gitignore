@@ -19,7 +19,7 @@ Thumbs.db
 .env
 .env.*
 
-# Additional analysis runs; do not commit participant or preview exports
+# Additional analysis runs; do not commit participant exports or other preview exports
 analysis/output_preview/
 analysis/output_main/
 preview_exports/
